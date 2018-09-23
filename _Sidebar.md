@@ -1,0 +1,7 @@
+* [Installation](https://github.com/torlenor/AbyleBotter/wiki/Installation)
+* [Bots](https://github.com/torlenor/AbyleBotter/wiki/Bots)
+  * [Discord](https://github.com/torlenor/AbyleBotter/wiki/Discord)
+  * [Matrix](https://github.com/torlenor/AbyleBotter/wiki/Matrix)
+* [Plugins](https://github.com/torlenor/AbyleBotter/wiki/Plugins)
+  * [Echo](https://github.com/torlenor/AbyleBotter/wiki/Echo)
+  * [SendMessages](https://github.com/torlenor/AbyleBotter/wiki/SendMessages)
